@@ -15,3 +15,13 @@ Welcome to the SOEN341 wiki!
 
 
 ***
+
+***
+
+* Name: An Ran Chen
+* Knowledge: Java, HTML, C++, CSS, JavaScript, MySQL, Python, Groovy, Ruby
+* Availability: To be determined
+* Product name: Ants (Hard working software)
+
+
+***
