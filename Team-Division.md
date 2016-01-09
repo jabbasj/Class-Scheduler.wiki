@@ -11,7 +11,7 @@ Enter your team / subject reference along with your email address:
 
 
 **Documentation team**
-* **Task**: requirement, design, verification
+* **Task**: requirement, design, verification (Both this section and the QA section have the same task. That can't be right)
 * **Team members**: 
 <br>1. 
 <br><br>
@@ -31,11 +31,12 @@ Enter your team / subject reference along with your email address:
 * **Task**: implementation, maintenance
 * **Team members**: 
 <br>1. Jafar Abbas
+<br>2. Jonathan Blanchard / jonathan.blanchard26@gmail.com
 <br><br>
 
 ***
 
-**To-Be-Determine** 
+**To-Be-Determined** 
 <br>Name: 
 <br><br>
 
