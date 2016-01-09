@@ -32,6 +32,7 @@ Enter your team / subject reference along with your email address:
 * **Team members**: 
 <br>1. Jafar Abbas
 <br>2. Jonathan Blanchard / jonathan.blanchard26@gmail.com
+<br>3. Alexander Gidaro / zgidaro@live.com
 <br><br>
 
 ***
@@ -39,5 +40,4 @@ Enter your team / subject reference along with your email address:
 **To-Be-Determined** 
 <br>Name: 
 <br><br>
-
 
