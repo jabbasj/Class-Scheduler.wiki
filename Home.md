@@ -32,7 +32,7 @@ Welcome to the SOEN341 wiki!
 * Knowledge: Assembly, C/C++, Perl, Shell/Bash, Python, HTML, PHP, Java
 * Experience: Worked in IT in a telecommunications department, wrote scripts to automate tasks for various devices.
 * Availability: Mon 13:00-17:30, Tues 11:30-13:00 && 14:00-16:00, Wed 13:30-17:30, Thurs 13:00-16:00, 2:30+, Fri 11:30-13:00
-* Product name: (I'll think of a name by Saturday night)
+* Product name: Genesis (formation of something... in this case, a schedule) or Build-a-Sched, offering two because why not.
 
 
 ***
