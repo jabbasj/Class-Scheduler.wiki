@@ -49,3 +49,8 @@ Product name: Project Solstice
 * Product Name: i'll come back on this.
 
 ***
+* Name: Samuel Dufresne
+* Knowledge: Java, HTML, Javascript, CSS, Python, MySQL, PHP
+* Availability: MON 13:00+, TUES 13:00+, WED 13:00-18:00, THUR 13:00+, FRI 10:00+
+* Product Name: Lotus (for its flexible nature)
+***
