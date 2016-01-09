@@ -43,3 +43,7 @@ Availability: Mon 11:30-1:30, 4:05-, Tuesday 8:15-, Wednesday 8:15-, Thursday 5:
 Product name: Project Solstice  
 
 ***
+Name: Alexander Rosser
+Knowledge: Java, Javascript, CSS, Bootstrap, HTML, AngularJS, QA Processes, Agile & WaterFall Development.
+Availability: Mon *-1:15, Tues *-2:45, Wed 10:15-5:45, Thur *-4:45 & 5:30-*, Fri 4:05-*
+Product Name: i'll come back on this.
