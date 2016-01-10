@@ -62,3 +62,9 @@ Product name: Project Solstice
 * Availability: (anytime before and after classes) Schedule: Monday 3-4, Tuesday 3-11, Wednesday 8-12 3-6, Thursday 3-6,   
 Friday 8-11 2-4
 * Product name: O.S.S (Optimal Scheduling System)
+
+***
+Name: Xiaojing YANG
+Knowledge: C/C++,Java
+Availability: Mon 1:05pm-, 4:05-, Tuesday 5:30pm-,Saturday all day, Sunday all day
+Product name: APlars
