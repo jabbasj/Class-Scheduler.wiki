@@ -23,7 +23,7 @@ Enter your team / subject reference along with your email address:
 * **Team members**: 
 <br>1. An Ran Chen / ky_chen93@hotmail.com
 <br>2. Saif Mahabub / rhythmsaif@gmail.com
-<br>3. Xiaojing YANG /y4155033@hotmail.com
+<br>3. Xiaojing YANG / y4155033@hotmail.com
 
 ***
 
