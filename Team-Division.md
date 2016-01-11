@@ -13,7 +13,7 @@ Enter your team / subject reference along with your email address:
 **Documentation team**
 * **Task**: requirement, design, verification (Both this section and the QA section have the same task. That can't be right)
 * **Team members**: 
-<br>1. 
+<br>1. Didier Darricau
 <br><br>
 
 ***
