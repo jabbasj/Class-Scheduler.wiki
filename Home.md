@@ -66,3 +66,9 @@ Name: Xiaojing YANG
 * Knowledge: C/C++,Java
 * Availability: Mon 1:05pm-, 4:05-, Tuesday 5:30pm-,Saturday all day, Sunday all day
 * Product name: APlars
+
+- Name : Didier Darricau
+- Knowledge : C++
+- Experience : Business Analyst
+- Availability : Monday 11:00 - 13:00 , Tuesday 8:00 - 13:00, Wednesday 10:00 - 12:00, Thursday 10:00 - 12:00 , and more when required. 
+- Product Name : ...
