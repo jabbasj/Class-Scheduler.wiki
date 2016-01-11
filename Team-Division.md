@@ -18,7 +18,7 @@ Enter your team / subject reference along with your email address:
 
 ***
 
-**Quality assurance team**
+**Quality assurance/Project Requirements team**
 * **Task**: requirement, design, verification
 * **Team members**: 
 <br>1. An Ran Chen / ky_chen93@hotmail.com
