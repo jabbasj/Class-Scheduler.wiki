@@ -16,15 +16,13 @@ Welcome to the SOEN341 wiki!
 
 ***
 
-***
 
 * Name: An Ran Chen
 * Knowledge: Java, HTML, C++, CSS, JavaScript, MySQL, Python, Groovy, Ruby
-* Availability: To be determined
+* Experience: Web-application testing and continuous integration development at McGill Univeristy ISR department.
+* Availability: Mon 9h-12h | Tues 9h-12h | Wed 12h30-17h | Thurs 9h-12h | Fri 3h-17h
 * Product name: Ants (Hard working software)
 
-
-***
 
 ***
 
