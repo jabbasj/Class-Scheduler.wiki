@@ -34,6 +34,7 @@ Enter your team / subject reference along with your email address:
 <br>2. Jonathan Blanchard / jonathan.blanchard26@gmail.com
 <br>3. Alexander Gidaro / zgidaro@live.com
 <br>4. Alexander Rosser, I can also help with the QA process
+<br>5. Samuel Dufresne
 <br><br>
 
 ***
