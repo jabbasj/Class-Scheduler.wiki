@@ -11,15 +11,17 @@ Enter your team / subject reference along with your email address:
 
 
 **Documentation team**
-* **Task**: requirement, design, verification (Both this section and the QA section have the same task. That can't be right)
+* **Phase**: requirement, design, verification 
 * **Team members**: 
 <br>1. Didier Darricau / didier.darricau@gmail.com
+<br>2. Victor Young
+
 <br><br>
 
 ***
 
 **Quality assurance/Project Requirements team**
-* **Task**: requirement, design, verification
+* **Phase**: requirement, design, verification
 * **Team members**: 
 <br>1. An Ran Chen / ky_chen93@hotmail.com
 <br>2. Saif Mahabub / rhythmsaif@gmail.com
@@ -28,7 +30,7 @@ Enter your team / subject reference along with your email address:
 ***
 
 **Developer team**
-* **Task**: implementation, maintenance
+* **Phase**: implementation, maintenance
 * **Team members**: 
 <br>1. Jafar Abbas
 <br>2. Jonathan Blanchard / jonathan.blanchard26@gmail.com
