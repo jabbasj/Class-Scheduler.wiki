@@ -14,7 +14,6 @@ Enter your team / subject reference along with your email address:
 * **Phase**: requirement, design, verification 
 * **Team members**: 
 <br>1. Didier Darricau / didier.darricau@gmail.com
-<br>2. Victor Young
 
 <br><br>
 
