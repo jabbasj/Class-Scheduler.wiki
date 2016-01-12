@@ -16,7 +16,7 @@ Project Name: Lotus Planner
 
 **Developer team**
 
-*Jafar Abbas 
+*Jafar Abbas  
 *Jonathan Blanchard  
 *Alexander Gidaro  
 *Alexander Rosser  
