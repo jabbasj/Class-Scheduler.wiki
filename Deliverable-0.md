@@ -17,9 +17,9 @@ Project Name: Lotus Planner
 **Developer team**
 
 *Jafar Abbas 
-*Jonathan Blanchard
-*Alexander Gidaro
-*Alexander Rosser
-*Samuel Dufresne
+*Jonathan Blanchard  
+*Alexander Gidaro  
+*Alexander Rosser  
+*Samuel Dufresne  
 
 Team Leader: Jonathan Blanchard
