@@ -1,6 +1,7 @@
 Team Members
 
-Team Name: Team TBA
+Team Name: Lotus  
+Project Name: Lotus Planner
 
 Quality assurance team
 
