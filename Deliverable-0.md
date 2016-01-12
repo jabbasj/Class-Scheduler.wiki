@@ -1,13 +1,13 @@
 Team Members
 
 Team Name: Lotus  
-Project Name: Lotus Planner
+Project Name: Lotus 
 
 **Quality assurance team**
 
 * An Ran Chen  
 * Saif Mahabub  
-* Xiaojing YANG  
+* Xiaojing Yang  
 
 **Documentation team**
 
