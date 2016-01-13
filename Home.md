@@ -13,3 +13,21 @@ Delivery 3: 	Implementation and test results /	**April  6**
 Delivery 4:	Final submission and demo	      /  **April 13**
 
 ***
+
+# Final Submission
+
+**The final submission consists of the software and the following documents**:
+<br>
+* User Manual explains the operation of the program from a user's perspective
+<br>
+* Design Documents describe the design of the software
+<br>
+* Implementation Notes describe key features of the code, problems encountered and their solutions, guidance for maintainers, . . .
+<br>
+* Test Report lists all tests and their results
+<br>
+* Demonstration Display and demonstration of all functions of the working system
+<br>
+* Source code consists of all of the code that you have written
+
+***
