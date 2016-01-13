@@ -77,5 +77,5 @@ Name: Xiaojing YANG
 ***
 * Name: Marc Estephan
 * Knowledge: C++, Java, HTML, Matlab
-* Availability: Mon 1:00 - 5:00, Tues 12:00 - 3:00, Wed 10:15 - 5:45, Thur 1:00 - 5:00, Fri 2:00 - 5:00
+* Availability: Mon 1:00 - 5:00, Tues 12:00 - 3:00, Wed 10:15 - 5:00, Thur 1:00 - 5:00, Fri 2:00 - 5:00
 * Product Name: Whatever you guys decide on.
