@@ -1,5 +1,3 @@
-Team Members
-
 Team Name: Lotus  
 Project Name: Lotus 
 
@@ -23,3 +21,5 @@ Project Name: Lotus
 * Samuel Dufresne  
 
 Team Leader: Jonathan Blanchard
+
+Github Repository: https://github.com/jabbasj/SOEN341
