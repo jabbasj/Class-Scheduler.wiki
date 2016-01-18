@@ -13,8 +13,9 @@
 * Participants: An Ran Chen, Saif Mahabub, Xiaojing Yang, Didier Darricau, Jonathan Blanchard, Alexander Gidaro, Alexander Rosser
 * Topic: Programming team organization
 * Discussion: The tutor handed us deliverable 0 and provided feedback on our domain model which was too simplistic. We promptly discussed the main changes which will be applied in our next deliverable. Then An Ran explained some core GitHub features to the rest of the developers so they can start collaborating in the near future. They moved on to argue which languages should be used for different part of the project, although nothing definitive was decided yet.
-* Conclusion: 1. The domain model will be reworked to include some main classes that were left out.
-              2. The developers will have a meeting next week to further discuss language selection issues.
+* Conclusion:
+     1. The domain model will be reworked to include some main classes that were left out.
+     2. The developers will have a meeting next week to further discuss language selection issues.
 
 ***
 **Meeting 3**
