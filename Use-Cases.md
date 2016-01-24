@@ -4,7 +4,7 @@
 * User can log in - Jafar
 * Admin can create student - An Ran 
 * Admin can create another admin - _ADD NAME HERE_
-* User can search for a course - _ADD NAME HERE_
+* User can search for a course - Xiaojing
 * Student can view their schedule for a semester - Saif Mahabub
 * Student can change semester to view - _ADD NAME HERE_
 * Student can view their course sequence - Jonathan Blanchard
