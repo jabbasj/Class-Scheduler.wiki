@@ -10,5 +10,5 @@
 * Student can view their course sequence - Jonathan Blanchard
 * Student can add course to schedule workshop from their course sequence - _ADD NAME HERE_
 * Student can access schedule workshop - _ADD NAME HERE_
-* Student can add constraints to the schedule generator - _ADD NAME HERE_
+* Student can add constraints to the schedule generator - Alexander Gidaro
 * Student, when selecting courses to add, can add _Wild Card Courses_, meant to represent Electives or Basic Science courses - _ADD NAME HERE_
