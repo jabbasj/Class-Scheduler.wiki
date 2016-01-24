@@ -1,4 +1,4 @@
-# Please write your name next to the use case you wish to have.  
+# Please write your name next to the use case you wish to have. Have yours done for the meeting on Friday.
 ## This is not an extensive list, it is just enough for everyone to do one so that we can compare and set up a standard based on the best one. 
 
 * User can log in - _ADD NAME HERE_
