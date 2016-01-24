@@ -1,7 +1,7 @@
 # Please write your name next to the use case you wish to have. Have yours done for the meeting on Friday.
 ## This is not an extensive list, it is just enough for everyone to do one so that we can compare and set up a standard based on the best one. 
 
-* User can log in - _ADD NAME HERE_
+* User can log in - Jafar
 * Admin can create student - _ADD NAME HERE_
 * Admin can create another admin - _ADD NAME HERE_
 * User can search for a course - _ADD NAME HERE_
