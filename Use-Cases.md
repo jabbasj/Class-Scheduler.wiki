@@ -6,7 +6,7 @@
 * Admin can create another admin - Alexander Rosser
 * User can search for a course - Xiaojing
 * Student can view their schedule for a semester - Saif Mahabub
-* Student can change semester to view - _ADD NAME HERE_
+* Student can change semester to view - Samuel Dufresne
 * Student can view their course sequence - Jonathan Blanchard
 * Student can add course to schedule workshop from their course sequence - _ADD NAME HERE_
 * Student can access schedule workshop - _ADD NAME HERE_
