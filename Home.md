@@ -5,7 +5,7 @@ Welcome to SOEN 341 Wiki!
 Delivery 0:     Team members and domain diagram        / ~~**January 13**~~
 <br>
 * Submission for Team meeting sheet weeks 1 and 2     / ~~**January 15**~~
-* Submission for Team meeting sheet weeks 3    / **January 25**
+* Submission for Team meeting sheet weeks 3    / ~~**January 25**~~
 
 Delivery 1:	Requirements, scope, and plan 	       / **February 11**
 <br>
