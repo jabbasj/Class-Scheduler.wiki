@@ -15,7 +15,7 @@ Enter your team / subject reference along with your email address:
 * **Team members**: 
 <br>1. Didier Darricau / didier.darricau@gmail.com
 <br>2. Marc Estephan / marc.estephan@gmail.com
-<br>3. Costa Papadakos
+<br>3. Costa Papadakos / cotsop@gmail.com
 <br><br>
 
 ***
