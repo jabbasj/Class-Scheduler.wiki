@@ -1,4 +1,5 @@
 **General Requirements**
+
 The program uses data provided in the files described below:
 1)1 1) A  file containing descriptions of all software engineering and computer science course and lab sections offered in the current academic year .
 2 2) A file containing all courses required for the program and its options,
