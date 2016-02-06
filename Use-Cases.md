@@ -4,10 +4,9 @@
 * [x] UC04 View current schedule.
 * [x] UC05 Select schedule to view.
 * [ ] UC06 Print schedule.
-* [ ] UC15 View Profile.
+* [ ] UC09 View Profile.
 * [ ] UC07 Change profile email.
 * [ ] UC08 Change profile password.
-* [ ] UC09 View course sequence.
 * [ ] UC10 Input schedule preferences.
 * [ ] UC11 Modify schedule preferences.
 * [ ] UC12 Generate course sequence.
