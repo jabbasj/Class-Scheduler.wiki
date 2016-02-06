@@ -2,7 +2,7 @@
 * [x] UC02 log out.
 * [x] UC03 Access academic record.
 * [x] UC04 View current schedule.
-* [ ] UC05 Select schedule to view.
+* [x] UC05 Select schedule to view.
 * [ ] UC06 Print schedule.
 * [ ] UC07 Change profile email.
 * [ ] UC08 Change profile password.
