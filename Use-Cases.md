@@ -11,3 +11,4 @@
 * UC11 Modify schedule preferences.
 * UC12 Generate course sequence.
 * UC13 View course list.
+* UC14 View course description   (details: from course list, select course and info is displayed in pop up window)
