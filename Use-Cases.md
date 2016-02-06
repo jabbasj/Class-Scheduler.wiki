@@ -1,4 +1,4 @@
-* UC01 log in.
+* [ ] UC01 log in.
 * UC02 log out.
 * UC03 Access academic record.
 * UC04 View current schedule.
