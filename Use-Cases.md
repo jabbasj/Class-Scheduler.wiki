@@ -3,11 +3,11 @@
 * [x] UC03 Access academic record.
 * [x] UC04 View current schedule.
 * [x] UC05 Select schedule to view.
-* [ ] UC06 Print schedule.
-* [ ] UC09 View Profile.
-* [ ] UC07 Change profile email.
-* [ ] UC08 Change profile password.
-* [ ] UC10 Input schedule preferences.
+* [x] UC06 Print schedule.
+* [x] UC09 View Profile.
+* [x] UC07 Change profile email.
+* [x] UC08 Change profile password.
+* [x] UC10 Input schedule preferences.
 * [ ] UC11 Modify schedule preferences.
 * [ ] UC12 Generate course sequence.
 * [ ] UC13 View course list.
