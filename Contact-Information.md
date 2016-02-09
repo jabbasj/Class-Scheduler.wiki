@@ -6,7 +6,7 @@
 
 ***
 
-* Name: Jafar Abbas
+* Name: Jafar Abbas (26346650)
 * Knowledge: C++, JavaScript, MySQL, C#, Python
 * Also familiar with: Perl, CoffeeScript, mongoDB, Node.js, Batch
 * Availability: Mon 1:00-5:30, Tues 2:30-5:30, Wed 11:30+, Thurs 10:00-1:00, 2:30+, Fri 11:30-3:00, 4:00+
