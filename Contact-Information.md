@@ -30,6 +30,7 @@
 * Experience: Worked in IT in a telecommunications department, wrote scripts to automate tasks for various devices.
 * Availability: Mon 13:00-17:30, Tues 11:30-13:00 && 14:00-16:00, Wed 13:30-17:30, Thurs 13:00-16:00, Fri 11:30-13:00
 * Product name: Genesis (formation of something... in this case, a schedule) or Build-a-Sched, offering two because why not.
+* Student ID: 27454805
 
 
 ***
