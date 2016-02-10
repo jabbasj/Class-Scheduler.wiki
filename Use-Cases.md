@@ -8,7 +8,7 @@
 * [x] UC07 Change profile email.
 * [x] UC08 Change profile password.
 * [x] UC10 Input schedule preferences.
-* [ ] UC11 Modify schedule preferences.
-* [ ] UC12 Generate course sequence.
-* [ ] UC13 View course list.
-* [ ] UC14 View course description   (details: from course list, select course and info is displayed in pop up window)
+* [x] UC11 Modify schedule preferences.
+* [x] UC12 Generate course sequence.
+* [x] UC13 View course list.
+* [x] UC14 View course description   (details: from course list, select course and info is displayed in pop up window)
